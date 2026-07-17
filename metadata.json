@@ -1,0 +1,7 @@
+{
+  "name": "UniAid",
+  "description": "A comprehensive AI-powered platform for high school graduates to bridge the gap between their results and future careers through OCR transcript analysis and intelligent matching.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
